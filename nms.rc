@@ -1,0 +1,22 @@
+#pragma code_page(65001)
+#include "version.h"
+1 VERSIONINFO
+FILEVERSION NMS_NUMBERS
+PRODUCTVERSION NMS_NUMBERS
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040A04B0"
+    BEGIN
+      VALUE "FileDescription", "No Man's Sea: sin límite del mapa / no map limit"
+      VALUE "FileVersion", NMS_VERSION
+      VALUE "ProductName", "No Man's Sea"
+      VALUE "ProductVersion", NMS_VERSION
+      VALUE "LegalCopyright", "(c) 2026 Victorcin. Licencia MIT"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x040A, 1200
+  END
+END

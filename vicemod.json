@@ -1,0 +1,8 @@
+{
+  "id": "no-mans-sea",
+  "name": "No Man's Sea",
+  "version": "1.1.0",
+  "author": "Victorcin",
+  "game_build": "1.0.2.1",
+  "needs": { "vicehook": "0.31.0" }
+}
